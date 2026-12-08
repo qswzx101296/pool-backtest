@@ -1,0 +1,4 @@
+.env
+.poolbacktest-cache/
+__pycache__/
+*.pyc
